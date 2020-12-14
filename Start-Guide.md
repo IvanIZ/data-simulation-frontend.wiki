@@ -10,5 +10,5 @@ Once you finish, cd into the folder and you can run the app using `npm start` Th
 
 You can use any text editor to edit the javascript and css in the src folder and refreshing the page in your browser should make it so you can see any updates you just made.
 
-### Reactstrap
-Sidenote: if you entered 'npm start' and then some errors show up saying "'react-script' is not recognized", just run 'npm install' before running 'npm start'. 
+### Sidenote
+If you entered 'npm start' and then some errors show up saying "'react-script' is not recognized", just run 'npm install' before running 'npm start'. 
