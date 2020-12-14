@@ -1,9 +1,9 @@
-## Node.js and npm installation
+## Step 1. Node.js and npm installation
 Install npm and Node.js from [here](https://nodejs.org/en/)
 Everything default should be okay.
 Once you're done, use `node -v` and `npm -v` to make sure you have installed correctly.
 
-## React installation
+## Step 2. React installation
 Run the command: `sudo npm install -g create-react-app`
 
 (this is on mac, not sure about other OS)
